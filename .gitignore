@@ -34,3 +34,6 @@ work/documentation/*
 /work/genesis/.qwen
 /work/genesis/.vscode
 /work/genesis/_imgs
+
+/.quarto/
+**/*.quarto_ipynb
